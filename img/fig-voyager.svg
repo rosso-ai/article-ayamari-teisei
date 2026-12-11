@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" role="img" aria-label="ボイジャー 1 号は地球から約 1 光日。再送を頼むと往復で約 2 日かかる">
+<rect width="700" height="430" fill="#ffffff"/>
+<circle cx="70.0" cy="100.0" r="30" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<path d="M50,90 q10,-14 24,-5 q9,9 -4,16 q-13,5 -20,-11 Z" fill="#22c55e"/>
+<text x="70.0" y="156.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>地球</text>
+<g transform="translate(630,96)"><path d="M-22,-4 A22,22 0 0 1 22,-4 Z" fill="#eef1f4" stroke="#1f2328" stroke-width="2.5"/><rect x="-7" y="-4" width="14" height="16" fill="#1f2328"/><line x1="0" y1="-4" x2="0" y2="-26" stroke="#1f2328" stroke-width="2"/><line x1="7" y1="8" x2="30" y2="26" stroke="#1f2328" stroke-width="2"/></g>
+<text x="630.0" y="156.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>ボイジャー 1 号</text>
+<line x1="110.0" y1="86.0" x2="583.2" y2="86.0" stroke="#1f6feb" stroke-width="2" />
+<path d="M582.1,90.8 L592.0,86.0 L582.1,81.2 Z" fill="#1f6feb"/>
+<text x="351.0" y="76.0" font-size="15" fill="#1f6feb" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>電波で片道 約 24 時間</text>
+<line x1="592.0" y1="116.0" x2="118.8" y2="116.0" stroke="#d97706" stroke-width="2" />
+<path d="M119.9,111.2 L110.0,116.0 L119.9,120.8 Z" fill="#d97706"/>
+<text x="351.0" y="140.0" font-size="14" fill="#d97706" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>「送り直して」と頼んだとしても、届くまで 約 2 日</text>
+<text x="351.0" y="180.0" font-size="14" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>2026 年 11 月 18 日、地球から 1 光日（約 259 億 km）に達した</text>
+<text x="351.0" y="202.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>1989 年に海王星へ近づいたボイジャー 2 号でも、片道 約 4 時間（約 44 億 km）</text>
+<text x="20.0" y="248.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>宇宙通信の Reed–Solomon 符号（CCSDS の RS(255, 223)）</text>
+<rect x="20.0" y="264.0" width="577.2" height="40.0" rx="3" fill="#dbe8fd" stroke="#1f6feb" stroke-width="1.5" />
+<rect x="597.2" y="264.0" width="82.8" height="40.0" rx="3" fill="#fdebd0" stroke="#d97706" stroke-width="1.5" />
+<text x="308.6" y="290.0" font-size="15" fill="#1f6feb" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>データ 223 バイト</text>
+<text x="638.6" y="290.0" font-size="14" fill="#d97706" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>32</text>
+<text x="20.0" y="330.0" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>255 バイトの符号語のうち 32 バイトが検査用。場所の分からない誤りを 16 バイトまで直せる</text>
+<text x="20.0" y="354.0" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>3MB の PDF なら 13,453 個の符号語に分かれ、検査用は 430,496 バイト（14.35%）</text>
+<text x="20.0" y="378.0" font-size="13" fill="#59636e" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>ボイジャーなどでは、この内側（通信路に近い側）に畳み込み符号という別の符号も重ねる</text>
+<text x="20.0" y="400.0" font-size="13" fill="#59636e" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>ボイジャー 2 号の天王星・海王星での通信では、Reed–Solomon 符号が使われた</text>
+</svg>

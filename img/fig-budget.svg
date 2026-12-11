@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" width="700" height="470" role="img" aria-label="元データ 10 個を 20 個に符号化したとき、消失だけ・誤りだけ・混在・限界を超えた例">
+<rect width="700" height="470" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>元データ 10 個 → 符号化データ 20 個（冗長データ 10 個）</text>
+<text x="20.0" y="56.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>条件：消失数 ＋ 2 × 誤り数 ≦ 10</text>
+<rect x="20.0" y="70.0" width="20.0" height="20.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.5" />
+<text x="47.0" y="86.0" font-size="14" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>正しい</text>
+<rect x="110.0" y="70.0" width="20.0" height="20.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="120.0" y="85.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<text x="137.0" y="86.0" font-size="14" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>消失（位置が分かる・1 ます）</text>
+<rect x="368.0" y="70.0" width="20.0" height="20.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="378.0" y="85.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<text x="395.0" y="86.0" font-size="14" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>誤り（位置が分からない・2 ます）</text>
+<text x="20.0" y="139.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>消失だけ</text>
+<rect x="130.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="141.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="154.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="178.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="189.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="202.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="226.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="237.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="250.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="274.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="285.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="298.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="322.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="333.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="346.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="370.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="381.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="394.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="418.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="429.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="442.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="466.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="477.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="490.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="514.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="525.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="538.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="562.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="573.0" y="139.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="586.0" y="118.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<text x="130.0" y="174.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>10 ＋ 2 × 0 ＝ 10</text>
+<rect x="330.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="347.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="364.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="381.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="398.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="415.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="432.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="449.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="466.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="483.0" y="161.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="499.0" y1="155.0" x2="499.0" y2="183.0" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="512.0" y="174.0" font-size="15" fill="#1a7f37" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>復元できる</text>
+<text x="20.0" y="219.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>誤りだけ</text>
+<rect x="130.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="154.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="165.0" y="219.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="178.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="202.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="226.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="250.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="274.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="285.0" y="219.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="298.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="322.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="346.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="357.0" y="219.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="370.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="394.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="418.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="442.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="466.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="477.0" y="219.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="490.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="514.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="538.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="562.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="573.0" y="219.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="586.0" y="198.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<text x="130.0" y="254.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>0 ＋ 2 × 5 ＝ 10</text>
+<rect x="328.0" y="238.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="345.0" y1="241.0" x2="345.0" y2="257.0" stroke="#cf222e" stroke-width="1" />
+<rect x="362.0" y="238.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="379.0" y1="241.0" x2="379.0" y2="257.0" stroke="#cf222e" stroke-width="1" />
+<rect x="396.0" y="238.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="413.0" y1="241.0" x2="413.0" y2="257.0" stroke="#cf222e" stroke-width="1" />
+<rect x="430.0" y="238.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="447.0" y1="241.0" x2="447.0" y2="257.0" stroke="#cf222e" stroke-width="1" />
+<rect x="464.0" y="238.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="481.0" y1="241.0" x2="481.0" y2="257.0" stroke="#cf222e" stroke-width="1" />
+<line x1="499.0" y1="235.0" x2="499.0" y2="263.0" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="512.0" y="254.0" font-size="15" fill="#1a7f37" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>復元できる</text>
+<text x="20.0" y="299.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>混在</text>
+<rect x="130.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="141.0" y="299.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="154.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="178.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="202.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="213.0" y="299.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="226.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="250.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="261.0" y="299.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="274.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="298.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="322.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="333.0" y="299.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="346.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="370.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="394.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="405.0" y="299.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="418.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="442.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="453.0" y="299.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="466.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="490.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="514.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="525.0" y="299.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="538.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="562.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="586.0" y="278.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<text x="130.0" y="334.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>4 ＋ 2 × 3 ＝ 10</text>
+<rect x="330.0" y="321.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="347.0" y="321.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="364.0" y="321.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="381.0" y="321.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="396.0" y="318.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="413.0" y1="321.0" x2="413.0" y2="337.0" stroke="#cf222e" stroke-width="1" />
+<rect x="430.0" y="318.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="447.0" y1="321.0" x2="447.0" y2="337.0" stroke="#cf222e" stroke-width="1" />
+<rect x="464.0" y="318.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="481.0" y1="321.0" x2="481.0" y2="337.0" stroke="#cf222e" stroke-width="1" />
+<line x1="499.0" y1="315.0" x2="499.0" y2="343.0" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="512.0" y="334.0" font-size="15" fill="#1a7f37" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>復元できる</text>
+<text x="20.0" y="379.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>限界を超える</text>
+<rect x="130.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="141.0" y="379.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="154.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="178.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="202.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="213.0" y="379.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="226.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="250.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="261.0" y="379.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="274.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="298.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="322.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="333.0" y="379.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="346.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="370.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="394.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="405.0" y="379.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="418.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="442.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="1.5" />
+<text x="453.0" y="379.0" font-size="14" fill="#cf222e" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>×</text>
+<rect x="466.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="490.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="514.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="525.0" y="379.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<rect x="538.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="562.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#fff" stroke="#1f2328" stroke-width="1.2" />
+<rect x="586.0" y="358.0" width="22.0" height="30.0" rx="4" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="597.0" y="379.0" font-size="14" fill="#8c959f" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>?</text>
+<text x="130.0" y="414.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>5 ＋ 2 × 3 ＝ 11</text>
+<rect x="330.0" y="401.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="347.0" y="401.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="364.0" y="401.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="381.0" y="401.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="398.0" y="401.0" width="13.0" height="16.0" rx="2" fill="#eef1f4" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="3 2"/>
+<rect x="413.0" y="398.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="430.0" y1="401.0" x2="430.0" y2="417.0" stroke="#cf222e" stroke-width="1" />
+<rect x="447.0" y="398.0" width="32.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<line x1="464.0" y1="401.0" x2="464.0" y2="417.0" stroke="#cf222e" stroke-width="1" />
+<rect x="481.0" y="398.0" width="19.0" height="22.0" rx="4" fill="#fbe0e2" stroke="#cf222e" stroke-width="2" />
+<rect x="498.0" y="398.0" width="19.0" height="22.0" rx="4" fill="#fff" stroke="#cf222e" stroke-width="2" stroke-dasharray="3 2"/>
+<line x1="499.0" y1="395.0" x2="499.0" y2="423.0" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="529.0" y="414.0" font-size="15" fill="#cf222e" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>保証されない</text>
+<text x="330.0" y="104.0" font-size="13" fill="#59636e" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>冗長データ 10 個分の帯</text>
+<text x="20.0" y="440.0" font-size="12.5" fill="#59636e" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>帯の見方：消失は 1 ます（灰）、誤り 1 個は 2 ますを赤い枠で囲む。帯は冗長データ 10 個分。</text>
+<text x="20.0" y="460.0" font-size="12.5" fill="#59636e" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>札：消失だけなら 10 個、誤りだけなら 5 個まで（超えた分は破線）</text>
+</svg>

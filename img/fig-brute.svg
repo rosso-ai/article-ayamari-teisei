@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 210" width="700" height="210" role="img" aria-label="20 点から 10 点を選ぶ総当たりは 184,756 通り。BW 法は連立一次方程式を 1 回解く">
+<rect width="700" height="210" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>元データ 10 個 → 20 個、誤り 5 個まで</text>
+<rect x="20.0" y="50.0" width="660.0" height="66.0" rx="8" fill="#fdebd0" stroke="#d97706" stroke-width="1.5" />
+<text x="40.0" y="78.0" font-size="15" fill="#d97706" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>総当たり</text>
+<text x="40.0" y="103.0" font-size="14.5" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>20 点から 10 点を選ぶ 184,756 通りで多項式を作り、通る点を数える</text>
+<rect x="20.0" y="128.0" width="660.0" height="66.0" rx="8" fill="#dcf3e3" stroke="#1a7f37" stroke-width="1.5" />
+<text x="40.0" y="156.0" font-size="15" fill="#1a7f37" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>Berlekamp–Welch 法</text>
+<text x="40.0" y="181.0" font-size="14.5" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>未知数 15（Q の係数）＋ 5（E の係数）＝ 20 個の連立一次方程式を 1 回解く</text>
+</svg>

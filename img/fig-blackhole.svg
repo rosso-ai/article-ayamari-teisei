@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 560" width="700" height="560" role="img" aria-label="Reed–Solomon 符号、シャミアの秘密分散、量子秘密分散、ブラックホールの思考実験のつながり">
+<rect width="700" height="560" fill="#ffffff"/>
+<rect x="40.0" y="30.0" width="280.0" height="150.0" rx="10" fill="#dbe8fd" stroke="#1f6feb" stroke-width="2" />
+<text x="180.0" y="83.0" font-size="16" fill="#1f6feb" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>Reed–Solomon 符号</text>
+<text x="180.0" y="113.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>k 点で多項式が決まる</text>
+<text x="180.0" y="138.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>→ 一部が欠けても戻せる</text>
+<rect x="380.0" y="30.0" width="280.0" height="150.0" rx="10" fill="#efe7fd" stroke="#8250df" stroke-width="2" />
+<text x="520.0" y="83.0" font-size="16" fill="#8250df" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>シャミアの秘密分散（1979）</text>
+<text x="520.0" y="113.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>k 点で多項式が決まる</text>
+<text x="520.0" y="138.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>→ k 点未満では秘密が分からない</text>
+<text x="650.0" y="170.0" font-size="11" fill="#59636e" text-anchor="end" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>［11］</text>
+<rect x="380.0" y="240.0" width="280.0" height="150.0" rx="10" fill="#dcf3e3" stroke="#1a7f37" stroke-width="2" />
+<text x="520.0" y="293.0" font-size="16" fill="#1a7f37" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>量子秘密分散（1999）</text>
+<text x="520.0" y="323.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>量子情報をかけらに分けて配る</text>
+<text x="520.0" y="348.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>量子誤り訂正符号と深く関係する</text>
+<text x="650.0" y="380.0" font-size="11" fill="#59636e" text-anchor="end" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>［13］</text>
+<rect x="40.0" y="240.0" width="280.0" height="150.0" rx="10" fill="#e5e7eb" stroke="#111827" stroke-width="2" />
+<text x="180.0" y="280.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>ブラックホールの思考実験</text>
+<text x="180.0" y="310.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>Hayden–Preskill（2007）</text>
+<text x="180.0" y="335.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>条件しだいで、投げ込んだ</text>
+<text x="180.0" y="360.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>量子情報が放射から戻る</text>
+<text x="310.0" y="380.0" font-size="11" fill="#59636e" text-anchor="end" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>［12］</text>
+<line x1="322.0" y1="105.0" x2="367.2" y2="105.0" stroke="#59636e" stroke-width="2" />
+<path d="M366.1,109.8 L376.0,105.0 L366.1,100.2 Z" fill="#59636e"/>
+<text x="349.0" y="95.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>同じ</text>
+<text x="349.0" y="127.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>多項式</text>
+<line x1="520.0" y1="184.0" x2="520.0" y2="227.2" stroke="#59636e" stroke-width="2" />
+<path d="M515.2,226.1 L520.0,236.0 L524.8,226.1 Z" fill="#59636e"/>
+<text x="530.0" y="214.0" font-size="13" fill="#59636e" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>量子版</text>
+<line x1="376.0" y1="315.0" x2="332.8" y2="315.0" stroke="#59636e" stroke-width="2" />
+<path d="M333.9,310.2 L324.0,315.0 L333.9,319.8 Z" fill="#59636e"/>
+<text x="350.0" y="305.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>似た</text>
+<text x="350.0" y="337.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>構造</text>
+<rect x="40.0" y="420.0" width="620.0" height="112.0" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5" />
+<text x="60.0" y="450.0" font-size="14.5" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>共通するのは「一部にアクセスできなくても、元の情報を復元できる」という考え方</text>
+<text x="60.0" y="478.0" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>内部にアクセスできないことを「消失」とみなすと、誤り訂正の問題として考えられる</text>
+<text x="60.0" y="508.0" font-size="13.5" fill="#cf222e" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>ブラックホールが Reed–Solomon 符号を使っている、という意味ではない</text>
+<text x="690.0" y="552.0" font-size="11" fill="#59636e" text-anchor="end" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>発表と論文［11］［12］［13］をもとに作った図</text>
+</svg>

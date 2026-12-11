@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" role="img" aria-label="GF(8) の計算の例：f(x) = 1 + 2x + 3x² を x = 2 で評価する">
+<rect width="700" height="360" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>GF(8)：0〜7 の数を、x² x 1 の係数の並びで表す（x³ = x + 1）</text>
+<rect x="20.0" y="44.0" width="70.0" height="40.0" rx="7" fill="#fff" stroke="#d1d9e0" stroke-width="2" />
+<text x="55.0" y="70.5" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='ui-monospace,Consolas,monospace'>0</text>
+<text x="55.0" y="100.0" font-size="13.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='ui-monospace,Consolas,monospace'>000</text>
+<text x="55.0" y="118.0" font-size="12.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>0</text>
+<rect x="104.0" y="44.0" width="70.0" height="40.0" rx="7" fill="#fff" stroke="#d1d9e0" stroke-width="2" />
+<text x="139.0" y="70.5" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='ui-monospace,Consolas,monospace'>1</text>
+<text x="139.0" y="100.0" font-size="13.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='ui-monospace,Consolas,monospace'>001</text>
+<text x="139.0" y="118.0" font-size="12.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>1</text>
+<rect x="188.0" y="44.0" width="70.0" height="40.0" rx="7" fill="#fff" stroke="#d1d9e0" stroke-width="2" />
+<text x="223.0" y="70.5" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='ui-monospace,Consolas,monospace'>2</text>
+<text x="223.0" y="100.0" font-size="13.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='ui-monospace,Consolas,monospace'>010</text>
+<text x="223.0" y="118.0" font-size="12.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>x</text>
+<rect x="272.0" y="44.0" width="70.0" height="40.0" rx="7" fill="#fff" stroke="#d1d9e0" stroke-width="2" />
+<text x="307.0" y="70.5" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='ui-monospace,Consolas,monospace'>3</text>
+<text x="307.0" y="100.0" font-size="13.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='ui-monospace,Consolas,monospace'>011</text>
+<text x="307.0" y="118.0" font-size="12.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>x+1</text>
+<rect x="356.0" y="44.0" width="70.0" height="40.0" rx="7" fill="#fff" stroke="#d1d9e0" stroke-width="2" />
+<text x="391.0" y="70.5" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='ui-monospace,Consolas,monospace'>4</text>
+<text x="391.0" y="100.0" font-size="13.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='ui-monospace,Consolas,monospace'>100</text>
+<text x="391.0" y="118.0" font-size="12.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>x²</text>
+<rect x="440.0" y="44.0" width="70.0" height="40.0" rx="7" fill="#fff" stroke="#d1d9e0" stroke-width="2" />
+<text x="475.0" y="70.5" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='ui-monospace,Consolas,monospace'>5</text>
+<text x="475.0" y="100.0" font-size="13.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='ui-monospace,Consolas,monospace'>101</text>
+<text x="475.0" y="118.0" font-size="12.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>x²+1</text>
+<rect x="524.0" y="44.0" width="70.0" height="40.0" rx="7" fill="#fff" stroke="#d1d9e0" stroke-width="2" />
+<text x="559.0" y="70.5" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='ui-monospace,Consolas,monospace'>6</text>
+<text x="559.0" y="100.0" font-size="13.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='ui-monospace,Consolas,monospace'>110</text>
+<text x="559.0" y="118.0" font-size="12.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>x²+x</text>
+<rect x="608.0" y="44.0" width="70.0" height="40.0" rx="7" fill="#fff" stroke="#d1d9e0" stroke-width="2" />
+<text x="643.0" y="70.5" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold" font-family='ui-monospace,Consolas,monospace'>7</text>
+<text x="643.0" y="100.0" font-size="13.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='ui-monospace,Consolas,monospace'>111</text>
+<text x="643.0" y="118.0" font-size="12.5" fill="#59636e" text-anchor="middle" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>x²+x+1</text>
+<text x="20.0" y="152.0" font-size="14" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>足し算は、ビットごとの排他的論理和（XOR）。掛け算は、積を x³ = x + 1 で割った余り。</text>
+<rect x="20.0" y="180.0" width="660.0" height="160.0" rx="10" fill="#fff" stroke="#1f6feb" stroke-width="2" />
+<text x="40.0" y="214.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>f(2) = 1 + 2·2 + 3·2²　の計算</text>
+<text x="40.0" y="246.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>1 項目：1</text>
+<text x="40.0" y="274.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>2 項目：2 × 2 = 4（2 は x。x × x = x² = 4）</text>
+<text x="40.0" y="302.0" font-size="15" fill="#1f2328" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>3 項目：3 × 2² = 3 × 4 = 7</text>
+<text x="40.0" y="330.0" font-size="15" fill="#1a7f37" text-anchor="start" font-weight="bold" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>合計：1 ⊕ 4 ⊕ 7 = 2（XOR で足す）</text>
+<text x="20.0" y="342.0" font-size="14" fill="#59636e" text-anchor="start" font-weight="normal" font-family='"Hiragino Sans","Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif'>x = 1〜5 の値は 0, 2, 3, 3, 2（記事の動画1の符号語）</text>
+</svg>

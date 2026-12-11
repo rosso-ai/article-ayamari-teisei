@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reed–Solomon符号を理解したかった（改訂版）</title>
+<!--
+  改訂版（Issue #51、指示 2389）に、指示 2457〜2465 の修正を足した版（Issue #65、2026-12-11）。構成の正は blog/source/outline.md。
+  図：img/*.svg（blog/tools/figures/make_figures.py が計算した値から作る。動画の例は bw_video_example.json から）
+  動画：video/*.mp4（教材アプリの 16:9 の画面を撮ったもの。H.264＋ひより解説ボイス・BGM 付き）
+  見出し画像：img/thumb-reed-solomon.png（Issue #71、指示 2548。描画は blog/tools/thumbnail/make_thumbs.py の 1番）
+-->
+<style>
+:root{--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--code:#f6f8fa}
+body{margin:0;color:var(--fg);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;line-height:1.85;font-size:16px}
+.wrap{max-width:760px;margin:0 auto;padding:46px 20px}
+h1{font-size:28px;line-height:1.4;margin:0 0 24px}
+h2{font-size:22px;line-height:1.5;margin:56px 0 16px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:18px;line-height:1.5;margin:36px 0 10px}
+p{margin:0 0 1.1em}
+figure{margin:0 0 1.8em}
+figure img,figure video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{font-size:13.5px;color:var(--muted);margin-top:6px}
+figure a{display:block}
+.formula{font-size:18px;text-align:center;background:var(--code);padding:10px;border-radius:6px;margin:0 0 1.2em}
+blockquote{margin:0 0 1.1em;padding:4px 16px;border-left:4px solid var(--line);color:var(--muted)}
+ol.src li{font-size:13.5px;word-break:break-all}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Reed–Solomon符号を理解したかった</h1>
+
+<figure>
+<img src="img/thumb-reed-solomon.png" alt="GF(8) の乗算表を青の濃淡のタイルにし、符号化の曲線と5点を白で重ねた見出し画像" width="1280" height="670">
+</figure>
+
+<p>Reed–Solomon符号（リード・ソロモン符号）というのはご存知でしょうか。</p>
+
+<p>データに冗長データを足しておき、一部が失われたり、値が変わってしまったりしても、元のデータに戻せるというアルゴリズムです。</p>
+
+<p>私はこのアルゴリズムについて全く知りませんでしたが、新しくうちの会社（株式会社Rosso）に入社したメンバーが、自己紹介でこのReed–Solomon符号について紹介していました。</p>
+
+<p>理解できなかったのが悔しかったので、調べてみました。</p>
+
+<!-- ============================================================ -->
+<h2>AIエージェントに可視化してもらった</h2>
+
+<p>調べてみましたが、全く分からなかったので、もうAIエージェント（Claude Code）に頼んでアニメーションを作ってもらいました。これなら分かるだろうと。</p>
+
+<figure>
+<video controls playsinline preload="metadata" poster="video/k3.jpg" src="video/k3.mp4"></video>
+<figcaption>動画1：元データ 3 個を 5 個に符号化し、x = 2・4 の 2 個が消えても元に戻すまで（GF(8)、2 分 16 秒）</figcaption>
+</figure>
+
+<p>やっぱり分かりませんでした。</p>
+
+<p>AIエージェントは分かりやすくするために元データの個数を 3 個に絞ってくれましたが、むしろ何をやっているのかさっぱり分かりません。</p>
+
+<p>そこで、逆にデータの個数を 10 個に増やしてもらいました。</p>
+
+<figure>
+<video controls playsinline preload="metadata" poster="video/k10.jpg" src="video/k10.mp4"></video>
+<figcaption>動画2：元データ 10 個を 20 個に符号化した版。工程と時間は動画1と同じ（GF(32)、2 分 16 秒）</figcaption>
+</figure>
+
+<p>私にはこちらの方が分かりやすかったです。</p>
+
+<p>ようやく理解できました。</p>
+
+<!-- ============================================================ -->
+<h2>そもそも何がデータなのか</h2>
+
+<p>私は最初、そもそもグラフ上の点が元データなのかと思っていました。</p>
+
+<p>しかし、実際は元データというのは多項式の係数で、その多項式を各点で評価して得られる値が符号化後のデータでした。</p>
+
+<figure>
+<a href="img/fig-pipeline.svg"><img src="img/fig-pipeline.svg" alt="元データ [1,2,3] がそのまま係数 m0=1, m1=2, m2=3 になり、多項式 f(x)=1+2x+3x² を x=1〜5 で評価した値が符号化データになる流れ。実数なら 6,17,34,57,86、GF(8) なら 0,2,3,3,2"></a>
+<figcaption>元データ [1, 2, 3] から符号化データができるまで（この記事の符号化方式。動画1の符号語 [0, 2, 3, 3, 2] は 5 段目の値）</figcaption>
+</figure>
+
+<p>復号は、この逆です。2 次式は x 座標の違う 3 点で一つに決まるので、5 点のうち 2 点が消えても、残りの 3 点から元の多項式を求め直せます。その係数を読めば、元データに戻ります。元データが 10 個なら 9 次以下の多項式になり、10 点で一つに決まります。</p>
+
+<h3>実数と有限体</h3>
+
+<p>図の放物線は実数で描いていますが、動画1・2 と実際の Reed–Solomon 符号は、有限体という決まった個数の数だけを使う世界で計算しています。動画1の GF(8) は 0〜7 の 8 個の数だけを使い、計算結果も必ず 0〜7 に収まります。そのため、同じ多項式 1 + 2x + 3x² でも値が変わり、点は曲線の上に並びません。</p>
+
+<figure>
+<a href="img/fig-real-vs-gf.svg"><img src="img/fig-real-vs-gf.svg" alt="左：実数で計算した放物線と 5 点（6,17,34,57,86）。右：GF(8) で計算した 5 点（0,2,3,3,2）。0〜7 に収まり曲線にならない"></a>
+<figcaption>同じ多項式を、実数と GF(8) で評価した値</figcaption>
+</figure>
+
+<figure>
+<a href="img/fig-gf8-calc.svg"><img src="img/fig-gf8-calc.svg" alt="GF(8) の 0〜7 の表し方と、f(x)=1+2x+3x² を x=2 で評価する計算：2×2=4、3×4=7、1⊕4⊕7=2"></a>
+<figcaption>GF(8) の計算の例：この多項式の x = 2 の値を求める（足し算は XOR、掛け算は x³ = x + 1 で割った余り）</figcaption>
+</figure>
+
+<p>有限体の中身は、私も十分には理解できていません。ここでは、実数の図は考え方の絵で、実際の符号化データは有限体で計算した値になる、という違いだけを押さえておきます。</p>
+
+<!-- ============================================================ -->
+<h2>どの程度の冗長性があるのか</h2>
+
+<p>消失は、どこが欠けたか（何番目か）が分かっている壊れ方です。誤りは、値が変わっていて、どこが変わったかが分からない壊れ方です。</p>
+
+<p>では、どのくらいデータがなくなったり、ぶっ壊れたりしても大丈夫なのでしょうか。</p>
+
+<p>訂正できる範囲は、次の条件で決まります。</p>
+
+<p class="formula">消失数 ＋ 2 × 誤り数 ≦ 冗長データ数</p>
+
+<p>なるほど。データが消失するよりも、誤っている方がタチが悪いんですね。</p>
+
+<figure>
+<a href="img/fig-budget.svg"><img src="img/fig-budget.svg" alt="元データ 10 個を 20 個に符号化した場合。消失 10 個、誤り 5 個、消失 4 個と誤り 3 個は復元できる。消失 5 個と誤り 3 個は 11 で、復元は保証されない"></a>
+<figcaption>元データ 10 個を 20 個に符号化した場合（冗長データ 10 個。消失は 1 ます、誤り 1 個は 2 ますを赤い枠で囲む）</figcaption>
+</figure>
+
+<p>条件を超えると、復元できないか、別のデータに直してしまうことがあります。</p>
+
+<figure>
+<video controls playsinline preload="metadata" poster="video/mixed.jpg" src="video/mixed.mp4"></video>
+<figcaption>動画3：元データ 10 個を 20 個に符号化し、消失 4 個と誤り 3 個（4 ＋ 2 × 3 ＝ 10）が同時に起きた例。壊すところから元と比べるまで（GF(32)、1 分 52 秒）</figcaption>
+</figure>
+
+<!-- ============================================================ -->
+<h2>どこが間違っているのか分からないのに、なぜ復元できるのか</h2>
+
+<p>元データ 10 個を 20 個に符号化し、そのうち 5 個が誤っているとします。9 次以下の多項式は、どの 10 点を選んでも、その 10 点を通るものが作れてしまいます。そのため、10 点を選んで多項式を作るだけでは、正しいかどうかは分かりません。</p>
+
+<p>正しい多項式（正しい式）は、誤りでない 15 点を通ります。誤った多項式（誤った式）は、正しい多項式と同じ点を多くても 9 点しか通れません（10 点が同じなら同じ多項式になるため）。誤った式が通れるのは、正しい点 9 点と誤りの 5 点を合わせても 14 点までです。15 点以上を通る 9 次以下の多項式は正しい多項式だけなので、それを見つければ元に戻せます。</p>
+
+<figure>
+<a href="img/fig-uniqueness.svg"><img src="img/fig-uniqueness.svg" alt="20 点のうち 5 点が誤り。正しい多項式は 15 点を通る。誤った多項式は正しい点 9 点と誤り 5 点の 14 点を通る"></a>
+<figcaption>正しい多項式は 15 点、誤った多項式は多くても 14 点（実数の直感図）</figcaption>
+</figure>
+
+<figure>
+<video controls playsinline preload="metadata" poster="video/uniq.jpg" src="video/uniq.mp4"></video>
+<figcaption>動画4：同じ設定（k = 10, n = 20, 誤り 5 個）で、15 点と 14 点の差を 1 場面ずつ見せるアニメーション。実数の直感図（1 分 24 秒）</figcaption>
+</figure>
+
+<!-- ============================================================ -->
+<h2>どうやって効率的に復元するのか</h2>
+
+<p>では、どうやって正しい多項式を見つけるのでしょうか。</p>
+
+<p>元データがたった10個、符号化後のデータが20個の場合でも、総当たりで探すと184,756通りも試すことになってしまいます。</p>
+
+<p>もっと大きなデータになると、とても現実的ではない数字になりますね。</p>
+
+<p>そこで、Berlekamp–Welch法（バーレカンプ・ウェルチ法）というものがあります。</p>
+
+<p>なんと、20個の未知数を持つ連立一次方程式を解けばいいそうです。素晴らしいですね。</p>
+
+<figure>
+<a href="img/fig-brute.svg"><img src="img/fig-brute.svg" alt="総当たりは 184,756 通り。Berlekamp–Welch 法は未知数 20 個の連立一次方程式を 1 回解く"></a>
+</figure>
+
+<p>誤りの位置で 0 になる多項式 E(x)（誤り位置多項式）を未知数として置くと、「どこが誤りか分からない」という問題が、連立一次方程式を解く問題に変わります。</p>
+
+<figure>
+<a href="img/fig-bw.svg"><img src="img/fig-bw.svg" alt="Berlekamp–Welch 法の 3 段階を、動画と同じ例（GF(32)、元データ 10 個、誤り 5 個）で示す。1：誤り位置多項式 E(x) を置く。2：Q(x)=f(x)E(x) として、20 個の未知数の連立一次方程式にする。3：解いて E(x) の根が誤りの位置 2・6・9・14・18、Q(x)÷E(x) で元データ 1〜7,1,2,3 に戻る"></a>
+<figcaption>動画5と同じ例（GF(32)、元データ 10 個を 20 個に符号化し、誤り 5 個）の流れ</figcaption>
+</figure>
+
+<figure>
+<video controls playsinline preload="metadata" poster="video/bw.jpg" src="video/bw.mp4"></video>
+<figcaption>動画5：Berlekamp–Welch 法で連立一次方程式を解き、誤りの位置と元データを求める全工程（GF(32)、2 分 04 秒）</figcaption>
+</figure>
+
+<!-- ============================================================ -->
+<h2>調べている途中で生じた 4 つの疑問</h2>
+
+<h3>疑問1：実際にはどのくらいの、どのようなデータを扱っているのか</h3>
+
+<p>例として、3MB の PDF を考えます。3MB は 3,000,000 バイトです。1 つの符号語の長さには有限体の大きさで上限があるので、大きなファイルは小さく分けてから符号化します。</p>
+
+<figure>
+<a href="img/fig-3mb.svg"><img src="img/fig-3mb.svg" alt="3MB の PDF を、Backblaze は 17 個に分けて冗長 3 個を足し 20 台のサーバーに置く（冗長 529,413 バイト、17.65%）。PAR2 の既定は 1,500 バイトのブロック 2,000 個に復旧ブロック 100 個（150,000 バイト、5%）"></a>
+<figcaption>3MB の PDF を 2 つの方式で守る場合（公開資料の構成を当てはめた計算［1］［2］［7］［8］）</figcaption>
+</figure>
+
+<p>クラウドストレージの Backblaze は、ファイルを 20 個のかけら（17 個がデータ、3 個がパリティ）にして、別々のサーバーに置いています［1］［2］。後年は 16 ＋ 4 や 15 ＋ 5 の構成も使っているそうです［3］。PAR2 は、ファイルの破損に備える復旧用データを作る形式です［7］。どちらも、壊れたかけらやブロックをチェックサムで見つけてから直すので、消失として扱います。ただし PAR2 については、仕様書の著者の一人が、どんな場合でも直るわけではないという趣旨のことを書いています［9］。</p>
+
+<h3>疑問2：なぜ再送ではなく誤り訂正が必要なのか</h3>
+
+<p>インターネットの通信なら、壊れたデータは送り直してもらえます。しかし宇宙通信では、送り直しを頼んだとしても時間がかかりすぎます。</p>
+
+<figure>
+<a href="img/fig-voyager.svg"><img src="img/fig-voyager.svg" alt="ボイジャー 1 号は 2026 年 11 月 18 日に地球から 1 光日（約 259 億 km）に達し、電波は片道約 24 時間、送り直しを頼むと届くまで約 2 日かかる。宇宙通信の RS(255,223) は 255 バイト中 32 バイトが検査用で、誤り 16 バイトまで直せる"></a>
+<figcaption>ボイジャーとの通信時間［14］［15］［16］［17］と、宇宙通信で使う Reed–Solomon 符号［4］［5］</figcaption>
+</figure>
+
+<p>宇宙通信の規格 CCSDS では、255 バイトのうち 32 バイトを検査用にする RS(255, 223) が定められていて、場所の分からない誤りを 16 バイトまで直せます［4］。ボイジャー 2 号の天王星・海王星での通信では、Reed–Solomon 符号が使われました。資料によると、それまでの Golay 符号では上乗せが 100% だったのが、およそ 20% に減りました（32 ÷ 223 で数えると約 14% です。どちらも、内側にかける畳み込み符号の分は別です）［5］。</p>
+
+<p>保存媒体やサーバーの故障も、送り直してくれる相手がいない例です。</p>
+
+<h3>疑問3：これは暗号化ではないのか</h3>
+
+<p>Reed–Solomon 符号は誤り訂正のための技術で、情報を隠すための技術ではありません。どの x で値を取ったかが分かっていれば、十分な数の点を手に入れた人は誰でも元に戻せます。情報を隠すには、AES などの暗号化アルゴリズムを別に使います。暗号化については、今回は詳しく扱いません。</p>
+
+<h3>疑問4：なぜブラックホールなのか</h3>
+
+<p>さて、そもそもなぜブラックホールの話で Reed–Solomon 符号が出てきたのでしょうか。</p>
+
+<p>これについても AI に聞いてみました。</p>
+
+<blockquote>
+<p>シャミアの秘密分散法は、秘密を多項式の定数項にし、ほかの係数をランダムに選んで、多項式上の点を 1 人に 1 つずつ配ります［11］。k 点で多項式が決まるという同じ性質を、Reed–Solomon 符号は元に戻すために使い、秘密分散は k 点未満では秘密が分からないようにするために使っています。</p>
+
+<p>量子情報にも量子秘密分散という方式があり、量子誤り訂正符号と深く関係しています［13］。ブラックホールについては、Hayden–Preskill の思考実験で、ある条件のもとでは投げ込んだ量子情報をホーキング放射から復元できる、という話があるそうです［12］。</p>
+
+<p>ブラックホールが Reed–Solomon 符号を使っているわけではありません。共通しているのは、一部にアクセスできなくても元の情報を復元できる、という考え方です。ただし、どちらも理想化した条件での話で、Reed–Solomon 符号との数学的な対応関係は、ここでは示していません。</p>
+</blockquote>
+
+<figure>
+<a href="img/fig-blackhole.svg"><img src="img/fig-blackhole.svg" alt="Reed–Solomon 符号とシャミアの秘密分散は同じ多項式の性質を使う。その量子版が量子秘密分散で、ブラックホールの Hayden–Preskill の思考実験と似た構造を持つ。ブラックホールが Reed–Solomon 符号を使っているわけではない"></a>
+<figcaption>AI の説明をもとにした図解（論文［11］［12］［13］をもとに作図）</figcaption>
+</figure>
+
+<p>……正直、よく分かりませんでした。</p>
+
+<p>申し訳ないですが、今の私にはここまでが限界です。</p>
+
+<!-- ============================================================ -->
+<h2>最後に</h2>
+
+<p>正直、ブラックホールの話は結局よく分かりませんでした。</p>
+
+<p>しかし、Reed–Solomon符号については理解できたと思います。</p>
+
+<p>自分の理解力を超えたものを理解するためにAIを使うというのは、とてもいいことだと思います。</p>
+
+<p>ただし、一筋縄ではいきません。やはり何度かトライアンドエラーが必要ですね。</p>
+
+<hr>
+
+<h2>出典・参考文献</h2>
+
+<ol class="src">
+<li>Backblaze, "Backblaze Vaults: Zettabyte-Scale Cloud Storage Architecture"（2015、のちに改訂）<a href="https://www.backblaze.com/blog/vault-cloud-storage-architecture/">https://www.backblaze.com/blog/vault-cloud-storage-architecture/</a></li>
+<li>Backblaze, "Backblaze Open Sources Reed-Solomon Erasure Coding Source Code"（2015-06-16）<a href="https://www.backblaze.com/blog/reed-solomon/">https://www.backblaze.com/blog/reed-solomon/</a></li>
+<li>Backblaze, "How Backblaze Scales Our Storage Cloud"（2024-05-21）<a href="https://www.backblaze.com/blog/how-backblaze-scales-our-storage-cloud/">https://www.backblaze.com/blog/how-backblaze-scales-our-storage-cloud/</a></li>
+<li>CCSDS 131.0-B-5, "TM Synchronization and Channel Coding", Blue Book, Issue 5（2023-09）4.3 節・5.2 節 <a href="https://ccsds.org/Pubs/131x0b5.pdf">https://ccsds.org/Pubs/131x0b5.pdf</a></li>
+<li>Ludwig &amp; Taylor, "Voyager Telecommunications", DESCANSO Design and Performance Summary Series, Article 4, JPL（2002-03）§6 <a href="https://descanso.jpl.nasa.gov/DPSummary/Descanso4--Voyager_new.pdf">https://descanso.jpl.nasa.gov/DPSummary/Descanso4--Voyager_new.pdf</a></li>
+<li>McEliece &amp; Swanson, "On the Decoder Error Probability for Reed-Solomon Codes", TDA Progress Report 42-84（1986）<a href="https://ntrs.nasa.gov/api/citations/19860013319/downloads/19860013319.pdf">https://ntrs.nasa.gov/api/citations/19860013319/downloads/19860013319.pdf</a></li>
+<li>Parity Volume Set Specification 2.0（2003-05-11）<a href="https://parchive.github.io/doc/Parity%20Volume%20Set%20Specification%20v2.0.html">https://parchive.github.io/doc/Parity%20Volume%20Set%20Specification%20v2.0.html</a></li>
+<li>par2cmdline のソース（commandline.cpp・libpar2.cpp）<a href="https://github.com/Parchive/par2cmdline">https://github.com/Parchive/par2cmdline</a></li>
+<li>仕様書の著者の発言、Parchive/par3cmdline issue #9（2019）<a href="https://github.com/Parchive/par3cmdline/issues/9">https://github.com/Parchive/par3cmdline/issues/9</a></li>
+<li>Backblaze/JavaReedSolomon（ReedSolomon.java）<a href="https://github.com/Backblaze/JavaReedSolomon">https://github.com/Backblaze/JavaReedSolomon</a></li>
+<li>A. Shamir, "How to Share a Secret", Communications of the ACM 22(11), 612–613（1979）<a href="https://doi.org/10.1145/359168.359176">https://doi.org/10.1145/359168.359176</a></li>
+<li>P. Hayden &amp; J. Preskill, "Black holes as mirrors: quantum information in random subsystems", JHEP 09 (2007) 120 <a href="https://arxiv.org/abs/0708.4025">https://arxiv.org/abs/0708.4025</a></li>
+<li>R. Cleve, D. Gottesman &amp; H.-K. Lo, "How to Share a Quantum Secret", Phys. Rev. Lett. 83, 648–651（1999）<a href="https://arxiv.org/abs/quant-ph/9901025">https://arxiv.org/abs/quant-ph/9901025</a></li>
+<li>JPL, "Voyager 2 Enters Final Planetary Encounter"（1989-06-05。地球から 42.7 億 km、電波が届くのに 4 時間近く）<a href="https://www.jpl.nasa.gov/news/voyager-2-enters-final-planetary-encounter/">https://www.jpl.nasa.gov/news/voyager-2-enters-final-planetary-encounter/</a></li>
+<li>JPL HORIZONS（暦の計算ツール。対象 Voyager 2〔-32〕、観測者は地球、1989-08-25 00:00 UT で、地球からの距離 29.58 天文単位、光の片道 約 246 分）<a href="https://ssd.jpl.nasa.gov/horizons/">https://ssd.jpl.nasa.gov/horizons/</a></li>
+<li>NASA, "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth"（2026-11-19）<a href="https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/">https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/</a></li>
+<li>NASA Scientific Visualization Studio, "How Far Away Is Voyager 1? One Light-Day, Explained"（2026-11-12。到達は 2026-11-18）<a href="https://svs.gsfc.nasa.gov/15120">https://svs.gsfc.nasa.gov/15120</a></li>
+</ol>
+
+<p style="font-size:13.5px;color:#59636e">［6］［10］は、前の下書きで書いた本文（ボイジャーの復号器の動き、Backblaze のライブラリの作り）の出典で、今回の本文では番号を付けていません。</p>
+
+</div>
+</body>
+</html>
